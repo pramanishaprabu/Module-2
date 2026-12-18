@@ -11,9 +11,14 @@ To write a Python program that defines a function which accepts two values and r
 5. Call the `result` function with the user-provided values.
 
 ## 🧾 Program
-
-Add code Here
-
+def result(a,b):
+  print(a%b)
+a=int(input())
+b=int(input())
+result(a,b)
 ## Output
-
+10
+3
+1
 ## Result
+Thus,the Python program to define a function that calculates the two modulo of two numbers using the 1% operator was executed successfully and the output was verified.
